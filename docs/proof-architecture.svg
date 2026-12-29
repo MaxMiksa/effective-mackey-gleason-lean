@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 558" width="1040" height="558" role="img" aria-label="Lean 4 formalization architecture for Effective Mackey-Gleason">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .title { font: 700 19px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 13px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #64748b; }
+      .box-title { font: 700 13.8px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .box-sub { font: 400 12px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #475569; }
+      .box-file { font: 600 11px Consolas, Menlo, monospace; fill: #64748b; }
+      .thm-title { font: 700 15px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #ffffff; }
+      .thm-sub { font: 400 12.2px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .track-left { font: 700 11px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0.06em; fill: #2563eb; }
+      .track-right { font: 700 11px "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 0.06em; fill: #b45309; }
+      .arrow { stroke: #94a3b8; stroke-width: 1.8; fill: none; }
+      .arrow-blue { stroke: #3b82f6; stroke-width: 1.8; fill: none; }
+      .arrow-dashed { stroke: #94a3b8; stroke-width: 1.8; stroke-dasharray: 5 4; fill: none; }
+    </style>
+    <marker id="ah" markerWidth="6" markerHeight="4.6" refX="5.4" refY="2.3" orient="auto">
+      <polygon points="0 0, 6 2.3, 0 4.6" fill="#94a3b8"/>
+    </marker>
+    <marker id="ah-blue" markerWidth="6" markerHeight="4.6" refX="5.4" refY="2.3" orient="auto">
+      <polygon points="0 0, 6 2.3, 0 4.6" fill="#3b82f6"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <rect class="bg" fill="#ffffff" x="0" y="0" width="1040" height="558" rx="14" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <text x="520" y="36" text-anchor="middle" class="title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Effective Mackey–Gleason — Lean 4 Proof Architecture</text>
+  <text x="520" y="56" text-anchor="middle" class="subtitle" fill="#64748b" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400">366 Lean files · 3,728 audited declarations · Lean 4.19.0 &amp; Mathlib v4.19.0 · standard axioms only</text>
+
+  <g filter="url(#shadow)">
+    <rect x="210" y="74" width="620" height="60" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="520" y="98" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">Regular Bipartite Ramanujan &amp; Mixed-Degree Expanders (Unconditional)</text>
+    <text x="520" y="118" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">RegularGraph.lean · NetworkMatching.lean · MixedFamily.lean · SignedRoot.lean</text>
+  </g>
+
+  <rect x="28" y="164" width="480" height="250" rx="12" fill="#f8fbff" stroke="#bfdbfe" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="44" y="183" text-anchor="start" class="track-left" fill="#2563eb" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">UNCONDITIONAL MATRIX &amp; CERTIFICATE CORE</text>
+
+  <rect x="532" y="164" width="480" height="250" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="996" y="183" text-anchor="end" class="track-right" fill="#b45309" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">GLOBAL ALGEBRA INTERFACES (CONDITIONAL + PAPER)</text>
+
+  <g filter="url(#shadow)">
+    <rect x="44" y="196" width="448" height="92" rx="10" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
+    <text x="268" y="220" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">1. Unconditional Matrix Fits &amp; Linearization</text>
+    <text x="268" y="240" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">All Mₙ(ℂ) (n ≥ 3) projection theorem with C(n, c)</text>
+    <text x="268" y="257" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Uniform K₀ &lt; 16.38710 on matrix spaces</text>
+    <text x="268" y="277" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">PlaneTheorem.lean · MatrixTransport.lean · Optimal.lean</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="44" y="306" width="448" height="92" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="268" y="330" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">2. Kernel Certificates &amp; Exact Obstructions</text>
+    <text x="268" y="350" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Seven-stage potential &lt; 0.328 · shared-ray U19 / B4</text>
+    <text x="268" y="367" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">One-step barrier 2⁻¹ᐟ³ · spin 1/2 · singular state</text>
+    <text x="268" y="387" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">Joint.lean · SharedKernel.lean · Barrier.lean · Normal.lean</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="548" y="196" width="448" height="92" rx="10" fill="#fefce8" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="772" y="220" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">3. Five-Band &amp; Two-Tail Rectangle Assembly</text>
+    <text x="772" y="240" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Conditional check over five-band &amp; compatible trials</text>
+    <text x="772" y="257" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Rectangle fit (147) &amp; pooled central budget (148/149)</text>
+    <text x="772" y="277" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">TailFit.lean · PooledBudget.lean · PanelBands.lean</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="548" y="306" width="448" height="92" rx="10" fill="#fefce8" stroke="#d97706" stroke-width="1.5"/>
+    <text x="772" y="330" text-anchor="middle" class="box-title" fill="#0f172a" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700">4. Real vN &amp; JBW* / Albert Interfaces</text>
+    <text x="772" y="350" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">ℂ (17884/16028) · ℝ (18670/16502) · JBW* (25460/19972)</text>
+    <text x="772" y="367" text-anchor="middle" class="box-sub" fill="#475569" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Albert chart interface · UHF closure · Calkin quotient</text>
+    <text x="772" y="387" text-anchor="middle" class="box-file" fill="#64748b" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="600">PanelJordan.lean · AlbertReduction.lean · Quotient.lean</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="28" y="448" width="560" height="82" rx="12" fill="#1e3a8a" stroke="#1e40af" stroke-width="1.6"/>
+    <text x="308" y="478" text-anchor="middle" class="thm-title" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Audit.lean — 3,728 / 3,728 Audited Declarations</text>
+    <text x="308" y="502" text-anchor="middle" class="thm-sub" fill="#cbd5e1" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="400">0 sorry · 0 custom axioms · propext, Classical.choice, Quot.sound</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="610" y="448" width="402" height="82" rx="12" fill="#334155" stroke="#475569" stroke-width="1.6"/>
+    <text x="811" y="478" text-anchor="middle" class="thm-title" fill="#ffffff" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Full Analytic Proofs in Paper (73 pp.)</text>
+    <text x="811" y="502" text-anchor="middle" class="thm-sub" fill="#cbd5e1" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="400">All-type vN &amp; JBW* · non-σ-finite · 96-port rectangles</text>
+  </g>
+
+  <path class="arrow" fill="none" stroke="#94a3b8" stroke-width="1.8" d="M 445 134 L 445 194" marker-end="url(#ah)"/>
+  <path class="arrow" fill="none" stroke="#94a3b8" stroke-width="1.8" d="M 595 134 L 595 194" marker-end="url(#ah)"/>
+
+  <path class="arrow-blue" fill="none" stroke="#3b82f6" stroke-width="1.8" d="M 268 288 L 268 304" marker-end="url(#ah-blue)"/>
+  <path class="arrow" fill="none" stroke="#94a3b8" stroke-width="1.8" d="M 772 288 L 772 304" marker-end="url(#ah)"/>
+
+  <path class="arrow-blue" fill="none" stroke="#3b82f6" stroke-width="1.8" d="M 268 398 L 268 446" marker-end="url(#ah-blue)"/>
+  <path class="arrow" fill="none" stroke="#94a3b8" stroke-width="1.8" d="M 660 398 L 660 426 L 460 426 L 460 446" marker-end="url(#ah)"/>
+  <path class="arrow-dashed" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="5 4" d="M 811 398 L 811 446" marker-end="url(#ah)"/>
+</svg>
