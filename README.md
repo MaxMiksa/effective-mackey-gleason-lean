@@ -70,7 +70,7 @@ The earlier entry points are in `FinalBands.lean` and `FinalJordan.lean`. The tw
 
 ## Proof architecture
 
-![Local import graph](docs/proof-architecture.svg)
+![Capacity and Jordan estimates with their hypotheses](docs/proof-architecture.svg)
 
 1. Transfer a finite family of dual potentials, route its loads and linearize a homogeneous map. The finite approximation is for the full dual.
 2. Fit the scalar copies, correct the common coordinates and combine two field blocks and four atoms. The unrestricted branch uses a continuous envelope; local measurability is a separate input in the other branch.
